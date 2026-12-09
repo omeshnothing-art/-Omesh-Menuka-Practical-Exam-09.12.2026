@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Digital Library Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Digital Library Portal</h1>
+
+<!-- ================= STRING MANIPULATION ================= -->
+<h2>String Manipulation</h2>
+
+<div class="box">
+  <b>1. Reverse title</b><br>
+  <input type="text" id="t1" placeholder="Book title">
+  <button onclick="task1()">Reverse</button>
+  <p class="result" id="r1"></p>
+</div>
+
+<div class="box">
+  <b>2. First, third and last character</b><br>
+  <input type="text" id="t2" placeholder="Book title">
+  <button onclick="task2()">Show</button>
+  <p class="result" id="r2"></p>
+</div>
+
+<div class="box">
+  <b>3. Longest word in description</b><br>
+  <textarea id="t3" rows="2" cols="40" placeholder="Book description"></textarea>
+  <button onclick="task3()">Find</button>
+  <p class="result" id="r3"></p>
+</div>
+
+<div class="box">
+  <b>4. Title to lowercase</b><br>
+  <input type="text" id="t4" placeholder="Book title">
+  <button onclick="task4()">Convert</button>
+  <p class="result" id="r4"></p>
+</div>
+
+<div class="box">
+  <b>5. Replace author name</b><br>
+  <textarea id="t5" rows="2" cols="40" placeholder="Description with author name"></textarea><br>
+  Old author: <input type="text" id="t5old">
+  New author: <input type="text" id="t5new">
+  <button onclick="task5()">Replace</button>
+  <p class="result" id="r5"></p>
+</div>
+
+<div class="box">
+  <b>6. Count words and special symbols</b><br>
+  <textarea id="t6" rows="2" cols="40" placeholder="Book description"></textarea>
+  <button onclick="task6()">Count</button>
+  <p class="result" id="r6"></p>
+</div>
+
+<!-- ================= ARRAYS ================= -->
+<h2>Arrays and Array Methods</h2>
+
+<div class="box">
+  <b>7. List of six books</b><br>
+  <button onclick="task7()">Show list</button>
+  <p class="result" id="r7"></p>
+</div>
+
+<div class="box">
+  <b>8. Fourth book</b><br>
+  <button onclick="task8()">Show fourth book</button>
+  <p class="result" id="r8"></p>
+</div>
+
+<div class="box">
+  <b>9. Popup input - last entered book</b><br>
+  <button onclick="task9()">Enter 3 books</button>
+  <p class="result" id="r9"></p>
+</div>
+
+<div class="box">
+  <b>10. Index of a book</b><br>
+  <input type="text" id="t10" placeholder="Book title">
+  <button onclick="task10()">Find index</button>
+  <p class="result" id="r10"></p>
+</div>
+
+<div class="box">
+  <b>11. map() - uppercase</b><br>
+  <button onclick="task11()">Convert</button>
+  <p class="result" id="r11"></p>
+</div>
+
+<div class="box">
+  <b>12. Remove duplicate books</b><br>
+  <button onclick="task12()">Remove duplicates</button>
+  <p class="result" id="r12"></p>
+</div>
+
+<div class="box">
+  <b>13. splice() - remove a book</b><br>
+  <input type="text" id="t13" placeholder="Book to remove">
+  <button onclick="task13()">Remove</button>
+  <p class="result" id="r13"></p>
+</div>
+
+<div class="box">
+  <b>14. splice() - add a new book</b><br>
+  <input type="text" id="t14" placeholder="New book">
+  <button onclick="task14()">Add</button>
+  <p class="result" id="r14"></p>
+</div>
+
+<!-- ================= FUNCTIONS ================= -->
+<h2>Functions and Calculations</h2>
+
+<div class="box">
+  <b>15. Fine calculator</b><br>
+  <input type="number" id="a15"> 
+  <select id="op15">
+    <option value="+">+</option>
+    <option value="-">-</option>
+    <option value="*">*</option>
+    <option value="/">/</option>
+  </select>
+  <input type="number" id="b15">
+  <button onclick="task15()">Calculate</button>
+  <p class="result" id="r15"></p>
+</div>
+
+<div class="box">
+  <b>16. Borrowing fee (1 euro per day)</b><br>
+  <input type="number" id="t16" placeholder="Days">
+  <button onclick="task16()">Calculate</button>
+  <p class="result" id="r16"></p>
+</div>
+
+<div class="box">
+  <b>17. Total price of 3 books</b><br>
+  <input type="number" id="p1" placeholder="Price 1">
+  <input type="number" id="p2" placeholder="Price 2">
+  <input type="number" id="p3" placeholder="Price 3">
+  <button onclick="task17()">Total</button>
+  <p class="result" id="r17"></p>
+</div>
+
+<div class="box">
+  <b>18. Palindrome book ID</b><br>
+  <input type="text" id="t18" placeholder="Book ID">
+  <button onclick="task18()">Check</button>
+  <p class="result" id="r18"></p>
+</div>
+
+<div class="box">
+  <b>19. Days remaining to return date</b><br>
+  <input type="date" id="t19">
+  <button onclick="task19()">Calculate</button>
+  <p class="result" id="r19"></p>
+</div>
+
+<!-- ================= VALIDATION ================= -->
+<h2>Input and Validation</h2>
+
+<div class="box">
+  <b>20. Membership number (8 digits)</b><br>
+  <button onclick="task20()">Enter number</button>
+  <p class="result" id="r20"></p>
+</div>
+
+<div class="box">
+  <b>21. Two popup values (number or string)</b><br>
+  <button onclick="task21()">Enter values</button>
+  <p class="result" id="r21"></p>
+</div>
+
+<div class="box">
+  <b>22. Book quantity (positive integer)</b><br>
+  <input type="text" id="t22" placeholder="Quantity">
+  <button onclick="task22()">Check</button>
+  <p class="result" id="r22"></p>
+</div>
+
+<div class="box">
+  <b>23. Email check</b><br>
+  <input type="text" id="t23" placeholder="Email">
+  <button onclick="task23()">Check</button>
+  <p class="result" id="r23"></p>
+</div>
+
+<!-- ================= FORMS ================= -->
+<h2>Membership Form</h2>
+
+<div class="box">
+  <b>24. Register member</b><br>
+  Name: <input type="text" id="mname"><br>
+  Email: <input type="text" id="memail"><br>
+  Phone: <input type="text" id="mphone"><br>
+  Category:
+  <select id="mcat">
+    <option>Student</option>
+    <option>Adult</option>
+    <option>Senior</option>
+  </select><br>
+  Date: <input type="date" id="mdate"><br>
+  <button onclick="addMember()">Register</button>
+  <button onclick="resetAll()">Reset</button>
+  <p class="result" id="r24"></p>
+</div>
+
+<div class="box">
+  <b>25. Registered members</b>
+  <table id="memberTable">
+    <tr><th>Name</th><th>Email</th><th>Phone</th><th>Category</th><th>Date</th></tr>
+  </table>
+</div>
+
+<!-- ================= OBJECTS ================= -->
+<h2>Objects, Time and Events</h2>
+
+<div class="box">
+  <b>27. Book object</b><br>
+  <button onclick="task27()">Show book object</button>
+  <p class="result" id="r27"></p>
+</div>
+
+<div class="box">
+  <b>28 and 30. Book cards (click the button to change colour)</b><br>
+  <div id="cards"></div>
+</div>
+
+<div class="box">
+  <b>29. Borrowing countdown timer</b><br>
+  <h2 id="timer" style="background:white;color:black">60</h2>
+  <button onclick="startTimer()">Start</button>
+  <button onclick="pauseTimer()">Pause</button>
+  <button onclick="resetTimer()">Reset</button>
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
